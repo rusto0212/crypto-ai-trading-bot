@@ -2,32 +2,6 @@
 
 **AI trading bot** for liquidity detection and algorithmic trading in crypto markets. Detect order book gaps, hidden walls, and liquidity sweeps across exchanges—then act on signals manually or via your own execution layer.
 
-[![Python](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/) [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE) [![Stars](https://img.shields.io/github/stars/asonglin/crypto-liquidity-ai-trading-bot)](https://github.com/asonglin/crypto-liquidity-ai-trading-bot/stargazers)
-
-![Crypto Liquidity AI Trading Bot](assets/image.png)
-
-<details>
-<summary><strong>📋 Table of contents</strong></summary>
-
-- [Why liquidity matters](#why-liquidity-matters)
-- [Who this is for](#who-this-is-for)
-- [Commercial use](#commercial-use)
-- [Backtest performance](#backtest-performance)
-- [Strategy concept](#strategy-concept)
-- [Architecture](#architecture)
-- [Quick start](#quick-start)
-- [What you get](#what-you-get)
-- [How liquidity hunting works](#how-liquidity-hunting-works)
-- [Installation](#installation)
-- [Supported exchanges](#supported-exchanges)
-- [Project layout](#project-layout)
-- [Use cases](#use-cases)
-- [Related projects](#related-projects)
-- [FAQ](#faq)
-- [Contributing](#contributing)
-
-</details>
-
 ---
 
 ## Why liquidity matters
@@ -54,8 +28,6 @@ This project may be useful for:
 If you are interested in **custom crypto trading bots** (liquidity, arbitrage, execution), **AI trading signal systems**, or **liquidity detection algorithms** and exchange API integrations:
 
 **For collaboration or development work:**
-
-- **Telegram** — [@k02_xx](https://t.me/k02_xx)
 
 ---
 
@@ -141,7 +113,7 @@ The codebase separates **data** (`modules/`, exchange APIs), **analysis** (`trad
 Run the main app with Node:
 
 ```bash
-git clone https://github.com/asonglin/crypto-liquidity-ai-trading-bot.git && cd crypto-liquidity-ai-trading-bot
+git clone https://github.com/rusto0212/crypto-liquidity-ai-trading-bot.git && cd crypto-liquidity-ai-trading-bot
 npm install
 ```
 
@@ -188,7 +160,7 @@ Signals you can get: *stop-loss clusters*, *sudden order book vacuum*, *liquidit
 ## Installation
 
 ```bash
-git clone https://github.com/asonglin/crypto-liquidity-ai-trading-bot.git
+git clone https://github.com/rusto0212/crypto-liquidity-ai-trading-bot.git
 cd crypto-liquidity-ai-trading-bot
 ```
 
